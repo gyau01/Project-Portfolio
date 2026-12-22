@@ -1,2 +1,2 @@
-# CSE-220
-Course for Java programming design
+# Engineering Projects Portfolio
+Elaboration on the personal website and resume.
